@@ -20,3 +20,5 @@ lim xcode build .
 
 No configuration needed: Limrun detects `project.yml`, runs XcodeGen on the
 build instance, and builds the generated project.
+
+See [Build with remote Xcode](https://docs.limrun.com/ios/build-with-xcode) in the Limrun docs.
